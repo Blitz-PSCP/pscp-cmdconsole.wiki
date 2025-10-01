@@ -24,7 +24,7 @@ The command info type is a table of data that is passed as the only argument for
 }
 ```
 
-## Command Context
+## The Command Context Struct
 This is the first argument in the execute command. It is an struct that contains, well, context about how the command was executed.
 
 Properties:
