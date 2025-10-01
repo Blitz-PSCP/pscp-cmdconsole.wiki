@@ -1,0 +1,1 @@
+PSCP CmdConsole is a small project made by @Flipstargamer to remove the impracticalness of chat commands.
